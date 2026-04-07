@@ -1,0 +1,322 @@
+[
+  {
+    "id": "t1_001",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a solid cylinder with a radius of 10mm and a height of 25mm.",
+    "expected_keywords": ["cylinder", "radius", "height"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_002",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a hollow cylinder (tube) with an inner radius of 5mm, outer radius of 10mm, and height of 20mm.",
+    "expected_keywords": ["cylinder", "difference", "inner", "outer"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_003",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a rectangular box that is 30mm wide, 20mm deep, and 15mm tall.",
+    "expected_keywords": ["cube"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_004",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a sphere with a radius of 15mm.",
+    "expected_keywords": ["sphere"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_005",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a cone with a base radius of 20mm, tip radius of 0mm, and height of 40mm.",
+    "expected_keywords": ["cylinder"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_006",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a flat washer with an inner diameter of 6mm, outer diameter of 18mm, and thickness of 2mm.",
+    "expected_keywords": ["cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_007",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a torus (donut shape) with a major radius of 20mm and a minor radius of 5mm.",
+    "expected_keywords": ["rotate_extrude", "circle"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_008",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a hexagonal prism with a flat-to-flat width of 20mm and height of 10mm.",
+    "expected_keywords": ["cylinder", "polygon", "hexagon"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_009",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a rectangular box with a cylindrical hole through the center. The box is 40mm x 40mm x 20mm and the hole has a diameter of 10mm going through the full height.",
+    "expected_keywords": ["cube", "cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t1_010",
+    "tier": 1,
+    "tier_name": "primitives",
+    "prompt": "Create a parametric solid box where width, depth, and height are variables set to 50mm, 30mm, and 10mm respectively.",
+    "expected_keywords": ["cube"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_001",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a parametric L-bracket with equal arm lengths of 40mm, wall thickness of 3mm, and a triangular gusset for reinforcement at the inner corner.",
+    "expected_keywords": ["cube", "union", "translate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_002",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a simple phone stand that holds a phone at a 60 degree angle. The base is 80mm wide, 60mm deep. Include a lip at the bottom to stop the phone from sliding.",
+    "expected_keywords": ["cube", "rotate", "translate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_003",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a parametric enclosure box with a removable lid. The inner dimensions are 50mm x 30mm x 20mm, wall thickness is 2mm. The lid should have a 1mm lip that fits inside the box.",
+    "expected_keywords": ["cube", "difference", "union"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_004",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a cable clip that mounts on a desk edge up to 20mm thick. The clip should hold a cable up to 8mm in diameter and snap into place.",
+    "expected_keywords": ["cylinder", "cube", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_005",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Design a parametric mounting bracket with two M3 screw holes (3.2mm diameter) on each end, spaced 20mm apart. The bracket is 80mm long, 20mm wide, and 4mm thick.",
+    "expected_keywords": ["cube", "cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_006",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a simple knob with a diameter of 30mm, height of 15mm, and a 5mm hex recess on the bottom for an M3 nut. Add 8 grip ridges around the outside edge.",
+    "expected_keywords": ["cylinder", "difference", "for"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_007",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a parametric shelf bracket that mounts to a wall. The bracket supports a shelf 150mm deep, with a 4mm thick plate that attaches to the wall and two diagonal support ribs.",
+    "expected_keywords": ["cube", "union", "translate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_008",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Design a simple funnel with a top opening diameter of 60mm, bottom spout diameter of 8mm, cone height of 40mm, and spout height of 20mm. Wall thickness is 2mm.",
+    "expected_keywords": ["cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_009",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a parametric hook that can hang over a rod up to 10mm in diameter. The hook body is 5mm thick, 60mm tall, and curves back 30mm at the top.",
+    "expected_keywords": ["rotate_extrude", "translate", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t2_010",
+    "tier": 2,
+    "tier_name": "assemblies",
+    "prompt": "Create a name badge holder clip that attaches to a shirt pocket. The badge window is 90mm x 55mm. Include a spring-loaded clip mechanism that opens at least 8mm.",
+    "expected_keywords": ["cube", "cylinder", "translate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_001",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Create a parametric spur gear with 20 teeth, a module of 2mm, pressure angle of 20 degrees, and a center bore of 5mm. Gear thickness should be 8mm.",
+    "expected_keywords": ["module", "for", "rotate", "cylinder"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_002",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Design a parametric lead screw nut housing for a T8 lead screw (8mm diameter, 2mm pitch). The housing should be 20mm x 20mm x 15mm with a flange for mounting with M3 screws.",
+    "expected_keywords": ["cube", "cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_003",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Create a parametric hinge with two 30mm x 20mm leaves, 3mm thickness, and a 4mm diameter pin hole. The hinge should have two mounting holes per leaf.",
+    "expected_keywords": ["cube", "cylinder", "union"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_004",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Design a NEMA 17 stepper motor mount plate. The motor has a 31mm bolt circle with 4 M3 holes and a 22mm center boss. The plate is 50mm x 50mm x 4mm.",
+    "expected_keywords": ["cube", "cylinder", "difference", "for"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_005",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Create a parametric shaft collar with an inner diameter of 8mm, outer diameter of 20mm, height of 10mm, and a single M3 clamping screw hole through the side.",
+    "expected_keywords": ["cylinder", "difference", "rotate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_006",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Design a timing belt pulley for a GT2 belt (2mm pitch). The pulley has 20 teeth, a 5mm shaft bore, and flanges on both sides to keep the belt on track.",
+    "expected_keywords": ["cylinder", "for", "rotate", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_007",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Create a parametric ball bearing holder for a 608 bearing (22mm outer diameter, 8mm inner diameter, 7mm width). The holder should press-fit the bearing with a tolerance of 0.2mm.",
+    "expected_keywords": ["cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_008",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Design a flexible cable chain link that can connect to others. Each link is 20mm long, 15mm wide, and 10mm tall with a 0.3mm gap for flexibility.",
+    "expected_keywords": ["cube", "cylinder", "difference", "union"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_009",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Create a parametric worm gear with 30 teeth, 2mm module, 20mm face width, and a 6mm center bore. Include keyway slot 2mm wide and 1mm deep.",
+    "expected_keywords": ["module", "for", "cylinder", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t3_010",
+    "tier": 3,
+    "tier_name": "mechanical",
+    "prompt": "Design a pneumatic tube fitting holder for 4mm OD tubing. The holder should mount flush to a panel with a 10mm hole, and include a barbed fitting style tube grip.",
+    "expected_keywords": ["cylinder", "difference", "union"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_001",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Create a parametric spiral staircase section with 5 steps. Each step is 200mm wide, 250mm deep, and 180mm tall. The staircase rotates 90 degrees total with a central support column of 50mm diameter.",
+    "expected_keywords": ["for", "rotate", "translate", "cube"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_002",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Design a Voronoi-inspired phone case for a generic 150mm x 75mm x 9mm phone. The case should be 2mm thick with organic hexagonal cutouts across the back for a modern aesthetic.",
+    "expected_keywords": ["for", "translate", "difference"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_003",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Create a parametric architectural column capital in the Doric style. Base diameter 60mm, top width 80mm x 80mm, total height 50mm with an echinus (curved molding) transition.",
+    "expected_keywords": ["cylinder", "cube", "rotate_extrude"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_004",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Design a fully parametric herringbone gear. 24 teeth, 2mm module, 15mm face width, 30 degree helix angle, 5mm center bore. The herringbone pattern should be symmetric about the midplane.",
+    "expected_keywords": ["for", "rotate", "linear_extrude", "mirror"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_005",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Create a parametric Penrose tile set — generate a single dart and kite tile with a golden ratio proportioned rhombus shape, 40mm edge length, 3mm thickness, with alignment notches.",
+    "expected_keywords": ["polygon", "linear_extrude"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_006",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Design a multi-material print-in-place ball and socket joint. The socket is 30mm outer diameter, the ball is 20mm diameter, with 0.4mm clearance. Print orientation should keep the joint assembled.",
+    "expected_keywords": ["sphere", "cylinder", "difference", "union"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_007",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Create a parametric involute tooth profile for a rack gear (linear gear) with 2mm module, pressure angle of 20 degrees, 10 teeth, 10mm face width, and a mounting flange.",
+    "expected_keywords": ["polygon", "linear_extrude", "for", "translate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_008",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Design a fully parametric castellated nut (castle nut) for an M8 bolt. The nut is 13mm across flats, 8mm tall with 6 evenly spaced castellations 3mm deep and 4mm wide.",
+    "expected_keywords": ["cylinder", "for", "difference", "rotate"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_009",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Create a parametric coil spring. Wire diameter 2mm, coil diameter 20mm, 8 turns, free length 60mm. The ends should be closed and ground flat for even seating.",
+    "expected_keywords": ["for", "rotate", "translate", "sphere"],
+    "expected_stl": true
+  },
+  {
+    "id": "t4_010",
+    "tier": 4,
+    "tier_name": "complex",
+    "prompt": "Design a recursive fractal-like tree structure 3 levels deep. The trunk is 10mm diameter, 40mm tall. Each branch splits into two at 45 degrees, scaled 0.7x from the parent. Minimum branch diameter is 2mm.",
+    "expected_keywords": ["module", "for", "rotate", "cylinder", "translate"],
+    "expected_stl": true
+  }
+]
